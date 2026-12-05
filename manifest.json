@@ -1,0 +1,54 @@
+{
+  "generated_at_utc": "2026-12-05T01:52:36Z",
+  "jobs": {
+    "apple": {
+      "count": 1670,
+      "sha256": "908f0bca38ddcd0e442aba2b86c2c4afb7b40f49b88697dce2d71ad9f8ab6c76",
+      "regex_count": 0,
+      "sources": [
+        "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-apple.json"
+      ]
+    },
+    "google-cn": {
+      "count": 112,
+      "sha256": "e2cb31ff396cde4ffc0634043432282f2037ab09035d329cc88e3d7bd218f6cc",
+      "regex_count": 0,
+      "sources": [
+        "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-google-cn.json"
+      ]
+    },
+    "cn": {
+      "count": 110117,
+      "sha256": "d0f3607f64b0a3f2061d8c94de4d799439ab50b4c0cd7a9eff40fb72307f4931",
+      "regex_count": 8,
+      "sources": [
+        "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-cn.json",
+        "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-tld-cn.json"
+      ]
+    },
+    "not-cn": {
+      "count": 27292,
+      "sha256": "628be55220a3f5be5387f617865d0868b7c629c5593de810f5f3e0ba993ac38c",
+      "regex_count": 151,
+      "sources": [
+        "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-geolocation-!cn.json"
+      ]
+    },
+    "geosite-category-ads-all": {
+      "count": 208460,
+      "sha256": "45b43f9d48ae32ef98ceab562b38dad0a31472d49fa4e11fc48706a18e720c19",
+      "regex_count": 0,
+      "sources": [
+        "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-category-ads-all.json"
+      ]
+    },
+    "anthropic": {
+      "count": 21,
+      "sha256": "05d19276ee56bd246c753794bb19efddc83171b4e945bdaf70042191ffccdcaa",
+      "regex_count": 0,
+      "sources": [
+        "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-anthropic.json"
+      ]
+    }
+  }
+}
