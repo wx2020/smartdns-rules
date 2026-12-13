@@ -29,7 +29,8 @@
       "min_lines": 5000,
       "sources": [
         "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-geolocation-!cn.json"
-      ]
+      ],
+      "extra_file": "manual-not-cn.txt"
     },
     {
       "name": "geosite-category-ads-all",

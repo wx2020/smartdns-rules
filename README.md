@@ -11,7 +11,7 @@
 | 文件 | 内容 |
 |---|---|
 | `cn.lst` | 国内域名（来自 `geosite-cn` + `geosite-tld-cn`），一行一域名 |
-| `not-cn.lst` | 非国内域名（来自 `geosite-geolocation-!cn`） |
+| `not-cn.lst` | 非国内域名（来自 `geosite-geolocation-!cn` + 手动补充 `manual-not-cn.txt`） |
 | `apple.lst` | Apple 服务域名（来自 `geosite-apple`，1665 个），供 smartdns 以 domestic 组解析（高优先级，和 cn.lst 相同策略） |
 | `google-cn.lst` | 可直连的 Google 服务域名（来自 `geosite-google-cn`，112 个），domestic 组解析，紧跟 apple.lst |
 | `geosite-category-ads-all.lst` | 全网广告拦截域名（来自 `geosite-category-ads-all`） |
@@ -36,6 +36,22 @@
 - 归一化：小写、去空白、丢弃含 `*()^$[]?\+|` 等非法字符的条目；保留 punycode。
 - 去重 + 排序，输出确定性（内容不变则无差异）。
 - `domain_regex` 无法用纯文本表达 → 单独存 `regex-*.txt`，不计入 `.lst`。
+
+## 手动补充规则
+
+上游 geosite 里缺失、但需要纳入分流的域名，维护在 `main` 分支的独立列表
+里，不直接改 `data` 分支的 `.lst`（会被每日 CI 覆盖）：
+
+| 文件 | 合并到 | 当前条目 |
+|---|---|---|
+| `manual-not-cn.txt` | `not-cn.lst` | `maven.org`（覆盖 `*.maven.org`） |
+
+- 格式：每行一个域名；空行、`#` 开头的行及行内 `#` 之后的内容忽略。
+- 条目与上游数据共用同一归一化/校验逻辑，去重后一起排序输出；因此每天
+  同步上游时，`not-cn.lst` 始终是「上游 + 手动补充」的合集。
+- 在 `sources.json` 对应 job 上加 `"extra_file": "<文件名>"` 即启用；
+  配置了但文件缺失/不可读会中止构建，避免静默发布漏掉手动规则的列表。
+- `manifest.json` 里记录 `extra_file` 与 `extra_count` 便于核对。
 
 ## 守卫
 

@@ -1,0 +1,5 @@
+# 手动补充到 not-cn.lst 的域名（与上游 geosite 同步时合并，不随上游更新丢失）
+# 每行一个域名；空行与 '#' 开头的行（含行内注释）忽略。
+# 条目与上游数据共用同一 normalize() 校验（小写、去前导点、过滤非法字符）。
+# smartdns 采用后缀匹配，写 maven.org 即覆盖 *.maven.org。
+maven.org
