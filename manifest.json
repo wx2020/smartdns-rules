@@ -1,0 +1,56 @@
+{
+  "generated_at_utc": "2026-12-18T22:51:20Z",
+  "jobs": {
+    "apple": {
+      "count": 1667,
+      "sha256": "cbc0851b890a55edcb0ea560de5f500b9b2fe10221463d8b4dacf253403c3fd1",
+      "regex_count": 0,
+      "sources": [
+        "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-apple.json"
+      ]
+    },
+    "google-cn": {
+      "count": 112,
+      "sha256": "e2cb31ff396cde4ffc0634043432282f2037ab09035d329cc88e3d7bd218f6cc",
+      "regex_count": 0,
+      "sources": [
+        "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-google-cn.json"
+      ]
+    },
+    "cn": {
+      "count": 108284,
+      "sha256": "e21436fdbc4a0912c8fadfcae5e86518be7b7c635fdb0ce414547547697d8e43",
+      "regex_count": 3,
+      "sources": [
+        "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-cn.json",
+        "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-tld-cn.json"
+      ]
+    },
+    "not-cn": {
+      "count": 26705,
+      "sha256": "6bbf5e462344b3dc0c8e81c1c12ce85a676fd11961f68e01ea1b4e8d2a6232ba",
+      "regex_count": 151,
+      "sources": [
+        "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-geolocation-!cn.json"
+      ],
+      "extra_file": "manual-not-cn.txt",
+      "extra_count": 1
+    },
+    "geosite-category-ads-all": {
+      "count": 216115,
+      "sha256": "561e014c719a1e1182d3da0ee6d17600ec11b5668bec6d929df63d393a7c66f4",
+      "regex_count": 0,
+      "sources": [
+        "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-category-ads-all.json"
+      ]
+    },
+    "anthropic": {
+      "count": 21,
+      "sha256": "05d19276ee56bd246c753794bb19efddc83171b4e945bdaf70042191ffccdcaa",
+      "regex_count": 0,
+      "sources": [
+        "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-anthropic.json"
+      ]
+    }
+  }
+}
