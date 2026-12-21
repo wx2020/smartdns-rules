@@ -14,6 +14,7 @@
 | `not-cn.lst` | 非国内域名（来自 `geosite-geolocation-!cn` + 手动补充 `manual-not-cn.txt`） |
 | `apple.lst` | Apple 服务域名（来自 `geosite-apple`，1665 个），供 smartdns 以 domestic 组解析（高优先级，和 cn.lst 相同策略） |
 | `google-cn.lst` | 可直连的 Google 服务域名（来自 `geosite-google-cn`，112 个），domestic 组解析，紧跟 apple.lst |
+| `domestic.lst` | **推荐消费的合并国内列表** = `apple ∪ google-cn ∪ cn` 去重排序（union 后 11 万+；gateway smartdns 用单条规则加载它，替代 apple/google-cn/cn 三条） |
 | `geosite-category-ads-all.lst` | 全网广告拦截域名（来自 `geosite-category-ads-all`） |
 | `regex-*.txt` | 源里的 `domain_regex`（仅归档；smartdns 不支持正则域匹配，未纳入 `.lst`） |
 | `manifest.json` | 行数、sha256、来源、构建时间 |
@@ -23,6 +24,7 @@
 
 - 分支（滚动）：
   - `https://raw.githubusercontent.com/wx2020/smartdns-rules/data/cn.lst`
+  - `https://raw.githubusercontent.com/wx2020/smartdns-rules/data/domestic.lst`（apple+google-cn+cn 合并，推荐）
   - `https://raw.githubusercontent.com/wx2020/smartdns-rules/data/not-cn.lst`
   - `https://raw.githubusercontent.com/wx2020/smartdns-rules/data/geosite-category-ads-all.lst`
 - Release（最新）：
